@@ -5,6 +5,7 @@ _**bash**_<br>
 `git checkout develop`<br>
 `git checkout -b feature/nova-funcionalidade`<br>
 
+
 * Desenvolva a Funcionalidade.
 * Após terminar:
 
