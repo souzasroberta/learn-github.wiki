@@ -17,11 +17,11 @@ Contém o código em desenvolvimento. Novos recursos (features) são integrados 
 
 ### Branches de Suporte:
 
-`* feature/*` – Para desenvolver novas funcionalidades.
+`feature/*` – Para desenvolver novas funcionalidades.
 
-`* release/*` – Para preparar uma nova versão de produção.
+`release/*` – Para preparar uma nova versão de produção.
 
-`* hotfix/*` – Para corrigir rapidamente problemas encontrados em produção.
+`hotfix/*` – Para corrigir rapidamente problemas encontrados em produção.
 
 
 ![Git Flow image](https://github.com/user-attachments/assets/99c5ecd2-8de9-48df-a83e-20940207fe59)
