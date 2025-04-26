@@ -1,4 +1,4 @@
-# 📚 Bem-vindo à Wiki do Projeto
+# 📚 Bem-vinda à Wiki do Projeto
 
 Seja bem-vinda!
 Aqui você encontrará informações importantes sobre como organizamos nosso fluxo de desenvolvimento e documentação de projetos.
