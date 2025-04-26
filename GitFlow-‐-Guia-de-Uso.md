@@ -7,10 +7,10 @@ O Gitflow define regras específicas sobre quando e como criar branches, tornand
 
 ## Principais Branches no Gitflow
 
-`main`
+* `main`
 Contém sempre a última versão de produção. Tudo que está aqui é estável.
 
-`develop`
+* `develop`
 Contém o código em desenvolvimento. Novos recursos (features) são integrados aqui antes de serem enviados para a produção.
 
 
