@@ -13,6 +13,8 @@ Contém sempre a última versão de produção. Tudo que está aqui é estável.
 `* develop`
 Contém o código em desenvolvimento. Novos recursos (features) são integrados aqui antes de serem enviados para a produção.
 
+
+
 ### Branches de Suporte:
 
 `* feature/*` – Para desenvolver novas funcionalidades.
