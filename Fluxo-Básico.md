@@ -1,14 +1,16 @@
-### 1. Desenvolvimento de uma Nova Funcionalidade
+### Desenvolvimento de uma Nova Funcionalidade
 
-```bash
-git checkout develop
-git checkout -b feature/nova-funcionalidade
+
+_**bash**_<br>
+`git checkout develop`<br>
+`git checkout -b feature/nova-funcionalidade`<br>
 
 * Desenvolva a Funcionalidade.
 * Após terminar:
 
-```bash
-git checkout develop
-git merge feature/nova-funcionalidade
-git branch -d feature/nova-funcionalidade
+
+_**bash**_<br>
+`git checkout develop`<br>
+`git merge feature/nova-funcionalidade`<br>
+`git branch -d feature/nova-funcionalidade`<br>
 
